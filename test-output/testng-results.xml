@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[estrablish of database connectivity]]>
+    </line>
+    <line>
+      <![CDATA[used for parallel test]]>
+    </line>
+    <line>
+      <![CDATA[used for parallel test]]>
+    </line>
+    <line>
+      <![CDATA[Closing of database connectivity]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-02-04T10:43:58 IST" name="Default suite" finished-at="2026-02-04T10:44:22 IST" duration-ms="24464">
+    <groups>
+    </groups>
+    <test started-at="2026-02-04T10:43:58 IST" name="Default test" finished-at="2026-02-04T10:44:22 IST" duration-ms="24464">
+      <class name="product.CreateProductTest">
+        <test-method is-config="true" signature="beforesuite()[pri:0, instance:product.CreateProductTest@233795b6]" started-at="2026-02-04T10:43:57 IST" name="beforesuite" finished-at="2026-02-04T10:43:58 IST" duration-ms="36" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[estrablish of database connectivity]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- beforesuite -->
+        <test-method is-config="true" signature="beforetest()[pri:0, instance:product.CreateProductTest@233795b6]" started-at="2026-02-04T10:43:58 IST" name="beforetest" finished-at="2026-02-04T10:43:58 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[used for parallel test]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- beforetest -->
+        <test-method is-config="true" signature="beforeclass()[pri:0, instance:product.CreateProductTest@233795b6]" started-at="2026-02-04T10:43:58 IST" name="beforeclass" finished-at="2026-02-04T10:44:07 IST" duration-ms="9236" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeclass -->
+        <test-method is-config="true" signature="beforemethod()[pri:0, instance:product.CreateProductTest@233795b6]" started-at="2026-02-04T10:44:07 IST" name="beforemethod" finished-at="2026-02-04T10:44:11 IST" duration-ms="4355" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="CreateProductwithMandatorydatedetailsTest()[pri:0, instance:product.CreateProductTest@233795b6]" started-at="2026-02-04T10:44:11 IST" name="CreateProductwithMandatorydatedetailsTest" finished-at="2026-02-04T10:44:20 IST" duration-ms="8709" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CreateProductwithMandatorydatedetailsTest -->
+        <test-method is-config="true" signature="aftermethod()[pri:0, instance:product.CreateProductTest@233795b6]" started-at="2026-02-04T10:44:20 IST" name="aftermethod" finished-at="2026-02-04T10:44:22 IST" duration-ms="1703" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method is-config="true" signature="afterclass()[pri:0, instance:product.CreateProductTest@233795b6]" started-at="2026-02-04T10:44:22 IST" name="afterclass" finished-at="2026-02-04T10:44:22 IST" duration-ms="312" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterclass -->
+        <test-method is-config="true" signature="aftertest()[pri:0, instance:product.CreateProductTest@233795b6]" started-at="2026-02-04T10:44:22 IST" name="aftertest" finished-at="2026-02-04T10:44:22 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[used for parallel test]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- aftertest -->
+        <test-method is-config="true" signature="aftersuite()[pri:0, instance:product.CreateProductTest@233795b6]" started-at="2026-02-04T10:44:22 IST" name="aftersuite" finished-at="2026-02-04T10:44:22 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Closing of database connectivity]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- aftersuite -->
+      </class> <!-- product.CreateProductTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
